@@ -1,0 +1,24 @@
+//bool isAlive = 3 < 16;
+//bool isAlive = 3 > 16;
+// bool isAlive = 3 == 16;
+// bool isAlive = 3 != 16;
+// bool isAlive = 3 != 16 && 3 > 3;
+// Console.WriteLine(isAlive);
+
+string name = Console.ReadLine().ToLower();
+
+if (name == "harre")
+{
+    Console.WriteLine("Hej");
+}
+else if (name == "martin")
+{
+    Console.WriteLine("Hej knasboll!");
+}
+else
+{
+    Console.WriteLine("Nooooo");
+}
+
+
+Console.ReadLine();
